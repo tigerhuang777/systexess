@@ -1,0 +1,17 @@
+{
+  "name": "systexess-bess-evaluator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "工商業表後儲能方案收益評估與客戶提案工具（零依賴原生 TypeScript + Vanilla CSS + Node 22 建置／測試；台電 114/10/01 三段式時間電價 × 115/02/01 日選時段型 4 小時需量反應）",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "test": "node --experimental-strip-types --test src/engine/calculator.test.ts src/engine/worker.test.ts",
+    "build": "node scripts/build.mjs --mode=web",
+    "build:single": "node scripts/build.mjs --mode=single",
+    "build:all": "npm run build && npm run build:single"
+  }
+}
